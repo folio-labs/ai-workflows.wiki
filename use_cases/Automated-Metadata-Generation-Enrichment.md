@@ -8,7 +8,7 @@ collections or enriching existing metadata has been identified as a promising
   a FOLIO Instance JSON record
 - From a prompt, generate a FOLIO Holding and Item JSON records that are associated with an 
   existing FOLIO Instance.
-
+- From a FOLIO order record, generate a FOLIO Instance and Holding records
 
 [ARL_SURVEY]: https://www.arl.org/wp-content/uploads/2024/03/Evolving-AI-Strategies-in-Libraries.pdf
 
