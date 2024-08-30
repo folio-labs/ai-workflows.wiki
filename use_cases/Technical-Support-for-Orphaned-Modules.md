@@ -9,3 +9,9 @@ Software might start out with a promising code base but due to institutional or 
 ## Stakeholders
 ## Requirements
 ## Possible Workflow
+
+
+## Resources
+- [Microsoft Copilot](https://copilot.microsoft.com/)
+- [Devin](https://www.cognition-labs.com/blog)
+- Google [Gemini Code Assistant](https://cloud.google.com/products/gemini/code-assist)
