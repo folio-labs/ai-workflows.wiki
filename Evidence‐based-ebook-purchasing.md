@@ -19,17 +19,17 @@ The idea is that by seeing which books in the large collection are used, you can
 1. Have access to large package of ebooks for a period of time (e.g. 1 year)
 1. Get a spreadsheet report of the usage and cost of each book in the package
 1. Decide which books should be selected based on a number of factors, with the aim being to make the most of a pre-agreed limit or minimum purchase (set as part of the agreement to access the package). The factors that inform this process include:
--- The spending limit and or minimum (which would have been part of the original agreement)
--- Cost and Usage based on publisher/supplier report (both need to be considered as e.g. a selection cheaper ebooks might have more usage total than the most used, but more expensive, ebook(s))
--- Use of books on course reading lists in the institution
--- Availability of books through other existing agreements
-1. Decide whether to spend additional funds on further purchases
+   1. The spending limit and or minimum (which would have been part of the original agreement)
+   1. Cost and Usage based on publisher/supplier report (both need to be considered as e.g. a selection cheaper ebooks might have more usage total than the most used, but more expensive, ebook(s))
+   1. Use of books on course reading lists in the institution
+   1. Availability of books through other existing agreements
+   1. Decide whether to spend additional funds on further purchases
 1. Inform publisher of purchase decisions
 1. Update information locally on which books have been permanently added to the collection as a result of this process. This could include:
--- adding or update catalogue records
--- updating discovery solutions
--- updating the record of the agreement/purchase order to indicate the purchased books
+   1. adding or update catalogue records
+   1. updating discovery solutions
+   1. updating the record of the agreement/purchase order to indicate the purchased books
 
 ## Resources
-* Emerald EBA model https://www.emeraldgrouppublishing.com/evidence-based-ebooks-acquisition
-* Beyond usage – Selection strategies for EBA programs https://doi.org/10.1016/j.acalib.2023.102662
+- Emerald EBA model https://www.emeraldgrouppublishing.com/evidence-based-ebooks-acquisition
+- Beyond usage – Selection strategies for EBA programs https://doi.org/10.1016/j.acalib.2023.102662
