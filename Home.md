@@ -12,4 +12,4 @@
 1. [Information Discovery](https://github.com/folio-labs/ai-workflows/wiki/Information-Discovery)
 1. [Narrative Circulation Rules](https://github.com/folio-labs/ai-workflows/wiki/Narrative-Circulation-Rules)
 1. [Technical Support for Orphaned Modules](https://github.com/folio-labs/ai-workflows/wiki/Technical-Support-for-Orphaned-Modules)
-1. [Analysis and decision making for evidenced-based ebook purchasing](https://github.com/folio-labs/ai-workflows/wiki/evidence-based-purchase)
+1. [Analysis and decision making for evidenced-based ebook purchasing](https://github.com/folio-labs/ai-workflows/wiki/Evidence%E2%80%90based-ebook-purchasing)
