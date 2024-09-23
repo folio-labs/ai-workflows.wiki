@@ -58,6 +58,7 @@ Additional Stakeholders:
 ## Requirements
 ## Possible Workflow
 
+https://github.com/folio-labs/ai-workflows/issues/5
 ### Title: Improve Item Search and Reservation Based on Limited Patron Information
 ### Description:
 
