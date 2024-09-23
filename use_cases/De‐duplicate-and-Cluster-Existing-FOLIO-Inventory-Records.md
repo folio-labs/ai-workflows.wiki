@@ -4,6 +4,10 @@ well as combined union catalog for a consortium of libraries.
 
 - Could a hybrid approach using LLMs and other technologies reduce the time and 
   complexity of current approaches? How?
+
+Yes, an LLM could perform more fuzzy de-dupe analysis on fields like title or author.
+
+
 - Is there an opportunity to coordinate with other libraries (both FOLIO and other ILSs) to share the 
   models and approaches? 
 - What opportunities exist for the larger organizations (OCLC, POD, Blue Core, etc) for collaboration?
