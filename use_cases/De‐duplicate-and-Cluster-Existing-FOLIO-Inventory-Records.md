@@ -13,6 +13,7 @@ well as combined union catalog for a consortium of libraries.
 - Catalog Librarians
 - Discovery users
 - AI Implementers
+- Creator
 
 ## Requirements
  - Implicated Modules:
