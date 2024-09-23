@@ -30,6 +30,12 @@ The idea is that by seeing which books in the large collection are used, you can
    1. updating discovery solutions
    1. updating the record of the agreement/purchase order to indicate the purchased books
 
+##Partial swimlane diagram
+The following swimlane diagram makes various assumptions about how a library might manage an EBA package, and mainly focusses on ensuring the data is available for discovery (both in inventory and in a KB) and the agreement is recorded using the agreements app. It treats the decision making process of what to purchase (which may be the most complex and nuanced part of the process where humans spend time trying to make a complex calculus of the best outcome and use of resources) as blackbox. It also doesn't properly consider the order and invoicing aspects and ignores the need to record license terms. Finally it assumes that the FOLIO instance is ready to go with an order and agreement for the supplier (i.e. no need to setup a new organisation, funds are available and can be allocated to the order/invoice etc.)
+
+![EBA example workflow in FOLIO](https://github.com/user-attachments/assets/ece4681b-4907-484c-b9d1-5a6055ccb86e)
+
+
 ##Folio modules and systems
 - Inventory
 - eHoldings
