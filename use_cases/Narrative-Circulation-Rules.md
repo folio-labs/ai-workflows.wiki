@@ -7,6 +7,7 @@ There are opportunities for AI to assist in creation of circulation rules.
 
 ## Stakeholders
 * Circulation Managers (library staff)
+* Patrons
 
 ## Requirements
 
