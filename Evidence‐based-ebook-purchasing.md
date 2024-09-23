@@ -11,6 +11,11 @@ The idea is that by seeing which books in the large collection are used, you can
 - ERM librarians
 - Faculty
 
+### Ethical / privacy concerns using AI / LLMs in the process
+- Sharing commercially in confidence terms (e.g. via licenses or monetary amounts paid)
+- Sharing institutional confidential information (bank information or monetary amounts when processing invoices)
+- Bias in recommendations for purchase (if an 'AI' is making or informing purchase decisions, do we understand on what basis recommendations are being made and what biases might be implicit in those recommendations)
+
 ## Requirements
 1. Ability to aggregate various data from a range of different sources including spreadsheets and library systems
 1. Ability to analyse the data to make the best use of available funds while meeting local collection development and access requirements
