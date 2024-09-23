@@ -36,7 +36,7 @@ The following swimlane diagram makes various assumptions about how a library mig
 ![EBA example workflow in FOLIO](https://github.com/user-attachments/assets/ece4681b-4907-484c-b9d1-5a6055ccb86e)
 
 
-##Folio modules and systems
+## Folio modules and systems
 - Inventory
 - eHoldings
 - Agreements
@@ -47,7 +47,7 @@ The following swimlane diagram makes various assumptions about how a library mig
 - eUsage
 - Course reading
 
-##External systems
+## External systems
 - Usage statistics in Spreadsheets
 - COUNTER stats (XML)
 - Discovery KB
