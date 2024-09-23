@@ -116,4 +116,20 @@ We need to create an Apache Airflow DAG that retrieves two MARC records from FOL
 
 ### **ChatGPT Applying this criteria**
 
-The normalized ISBN for `9783828840355` is **382884035**. This was done by taking the last 10 characters and removing the last one, according to the normalization guidelines.
+Using these guidelines please normalize this: (OCoLC)04114770
+
+ChatGPT said:
+ChatGPT
+The normalized OCLC number for (OCoLC)04114770 is 4114770. This result was achieved by removing non-numeric characters and leading zeros, as per the normalization guidelines. ​​
+
+You said:
+Using these guidelines please normalize this: 0084-1382
+ChatGPT said:
+ChatGPT
+The normalized ISSN for 0084-1382 is 0084-1382. According to the guidelines, no normalization is required for ISSNs, so it remains unchanged. ​​
+
+You said:
+Using these guidelines please normalize this: 9783828840355
+ChatGPT said:
+ChatGPT
+The normalized ISBN for 9783828840355 is 382884035. This was done by taking the last 10 characters and removing the last one, according to the normalization guidelines. ​
