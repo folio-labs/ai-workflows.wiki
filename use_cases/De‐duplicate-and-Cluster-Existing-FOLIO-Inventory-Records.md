@@ -11,8 +11,9 @@ well as combined union catalog for a consortium of libraries.
 ## Stakeholders
 
 ## Requirements
- - Mod Source Record Storage
- - Mod Inventory
- - Mod Inventory Storage
+ - Implicated Modules:
+      - Mod Source Record Storage
+      - Mod Inventory
+      - Mod Inventory Storage
 
 ## Possible Workflows
