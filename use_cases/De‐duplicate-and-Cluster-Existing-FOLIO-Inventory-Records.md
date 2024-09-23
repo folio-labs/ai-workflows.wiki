@@ -98,7 +98,3 @@ We need to create an Apache Airflow DAG that retrieves two MARC records from FOL
 - Authentication to FOLIO API should use an existing access token mechanism.
 - Ensure the correct FOLIO environment URL and authentication headers are used in the DAG.
 - The task should be able to handle errors such as missing HRIDs or failed API requests gracefully.
-
----
-
-Let me know if you'd like any revisions!
