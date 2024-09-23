@@ -112,3 +112,8 @@ We need to create an Apache Airflow DAG that retrieves two MARC records from FOL
 - Authentication to FOLIO API should use an existing access token mechanism.
 - Ensure the correct FOLIO environment URL and authentication headers are used in the DAG.
 - The task should be able to handle errors such as missing HRIDs or failed API requests gracefully.
+
+
+### **ChatGPT Applying this criteria**
+
+The normalized ISBN for `9783828840355` is **382884035**. This was done by taking the last 10 characters and removing the last one, according to the normalization guidelines.
