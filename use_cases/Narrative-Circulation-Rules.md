@@ -6,5 +6,13 @@ There are opportunities for AI to assist in creation of circulation rules.
 - How might an AI use NLP to develop new circulation rules based on a narrative provided by a staff member? How would one validate that the narrative was modeled correctly?
 
 ## Stakeholders
+* 
 ## Requirements
+
+### FOLIO Modules:
+* Circulation (for all circulation rules and policies)
+* Inventory (for material types)
+* Tenant settings (for Locations)
+* Users (for user groups)
+
 ## Possible Workflow
