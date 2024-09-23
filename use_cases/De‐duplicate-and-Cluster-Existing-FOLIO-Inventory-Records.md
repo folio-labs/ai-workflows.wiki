@@ -10,6 +10,10 @@ well as combined union catalog for a consortium of libraries.
 
 ## Stakeholders
 
+- Catalog Librarians
+- Discovery users
+- AI Implementers
+
 ## Requirements
  - Implicated Modules:
       - Mod Source Record Storage
