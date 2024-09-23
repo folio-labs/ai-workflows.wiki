@@ -30,6 +30,22 @@ The idea is that by seeing which books in the large collection are used, you can
    1. updating discovery solutions
    1. updating the record of the agreement/purchase order to indicate the purchased books
 
+##Folio modules and systems
+- Inventory
+- eHoldings
+- Agreements
+- Orders
+- Invoices
+- Finance
+- Circulation
+- eUsage
+- Course reading
+
+##External systems
+- Usage statistics in Spreadsheets
+- COUNTER stats (XML)
+- Discovery KB
+
 ## Resources
 - Emerald EBA model https://www.emeraldgrouppublishing.com/evidence-based-ebooks-acquisition
 - Beyond usage – Selection strategies for EBA programs https://doi.org/10.1016/j.acalib.2023.102662
