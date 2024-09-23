@@ -15,6 +15,11 @@ well as combined union catalog for a consortium of libraries.
 - AI Implementers
 - Creator
 
+## Ethical Issues
+
+- The transparency of the technique
+- The loss of gainful employment (loss of institutional knowledge)
+
 ## Requirements
  - Implicated Modules:
       - Mod Source Record Storage
