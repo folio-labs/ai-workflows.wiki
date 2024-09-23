@@ -116,8 +116,8 @@ We need to create an Apache Airflow DAG that retrieves two MARC records from FOL
 
 ### **ChatGPT Applying this criteria**
 
+You said:
 Using these guidelines please normalize this: (OCoLC)04114770
-
 ChatGPT said:
 ChatGPT
 The normalized OCLC number for (OCoLC)04114770 is 4114770. This result was achieved by removing non-numeric characters and leading zeros, as per the normalization guidelines. ​​
