@@ -4,6 +4,24 @@ For example, patron said: I'm looking for a book that will help me understand qu
 
 ## Stakeholders
 
+Internal Stakeholders:
+
+* Library staff: Librarians, circulation staff, and technical staff who interact with the system and are directly affected by its performance.
+* IT department: The team responsible for developing and maintaining the system, including software engineers, database administrators, and system architects.
+* Management: Library administrators and decision-makers who oversee the library's operations and allocate resources.
+
+External Stakeholders:
+
+* Patrons: The primary users of the system who benefit from improved search and reservation capabilities.
+* Community members: Individuals who may not be regular library patrons but may benefit from the library's services.
+* Funding agencies: Organizations that provide financial support to the library and may be interested in the system's impact on patron satisfaction and usage.
+
+Additional Stakeholders:
+
+* Vendors: Companies that provide software, hardware, or other services related to the system.
+* Industry experts: Professionals in the fields of library science, information technology, and user experience design who can provide insights and guidance.
+* Regulatory bodies: Government agencies or industry associations that may have regulations or standards related to data privacy and security.
+
 ## Requirements
 ## Possible Workflow
 
